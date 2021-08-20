@@ -18,8 +18,18 @@ Progate, serta demo mengikuti suatu pelajaran di Progate</td>
     <td>HTML & CSS I : Developing Web Page
         <ol>
            <li>Chapter 1 : Memulai dengan HTML</li>
+              <ol>
+                 <li>Memulai dengan HTML</li>
+                 <li>Judul dan Paragraf</li>
+                 <li>Tautan</li>
+                 <li>Gambar</li>
+                 <li>Daftar</li></ol>
            <li>Chapter 2 : Memulai dengan CSS</li>
-        </ol></td>
+           <li>Chapter 3 : Layout (Tata Letak) Dasar</li>
+           <li>Chapter 4 : Header</li>
+           <li>Chapter 5 : Footer</li>
+           <li>Chapter 6 : Konten</li>
+           <li>Chapter 7 : Formulir</li></ol></td>
     <td>Progate Self-paced learning</td>
   </tr>
   <tr>
